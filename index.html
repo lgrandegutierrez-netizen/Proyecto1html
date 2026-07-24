@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 17-07-2026</title>
+
+    <link rel="stylesheet" href="wwwroot/estilo.css?v=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #948a8a;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, .4);
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .form-section {
+            background: white;
+            width: 380px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, .3);
+        }
+
+        .form-section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .botones {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        button {
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:first-child {
+            background: #1e3d59;
+        }
+
+        button:last-child {
+            background: #e74c3c;
+        }
+
+        footer {
+            background: #1e3d59;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+
+        .titulo {
+            color: blue;
+        }
+    </style>
+
+    <script src="wwwroot/miscript.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>
+            <span class="titulo">Practica</span> 17-07-2026
+        </h1>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+
+            <h2>Formulario de Contacto</h2>
+
+            <form>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad">
+
+                <label for="fecha">Fecha de nacimiento:</label>
+                <input type="date" id="fecha">
+
+                <label for="pais">País:</label>
+                <select id="pais">
+                    <option>Seleccione un país</option>
+                    <option>El Salvador</option>
+                    <option>Guatemala</option>
+                    <option>Honduras</option>
+                    <option>Nicaragua</option>
+                    <option>Costa Rica</option>
+                </select>
+
+                <div class="botones">
+                    <button type="button">Enviar</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Luis Grande</p>
+    </footer>
+
+</body>
+
+</html>
